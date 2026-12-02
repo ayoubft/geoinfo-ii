@@ -43,15 +43,15 @@ Le rapport doit être structuré et précis pour permettre la reproductibilité 
 (empaquetage)=
 ## 3. Empaquetage et remise du projet
 Suis la méthode d'empaquetage du TP1 et la procédure de partage de l'étape II :
-1. Regroupe dans un dossier `nom_prenom_projet` : la geodatabase `.gpkg` (couches `source_`, `temp_`, `input_`, `results_`), les rasters (GeoTIFF), le notebook Python maître `.ipynb`, le `README` et le fichier d'environnement, ainsi que le projet `.qgz` et le modèle `.model3` si tu as utilisé QGIS.
+1. Regroupe dans un dossier `nom_prenom_projet` : la geodatabase `.gpkg` (contenant les couches classées dans les groupes `source`, `temp`, `input`, `results`), les rasters (GeoTIFF), le notebook Python maître `.ipynb`, le `README` et le fichier d'environnement, ainsi que le projet `.qgz` et le modèle `.model3` si tu as utilisé QGIS.
 2. Vérifie que le projet s'ouvre sans couche manquante (dans QGIS, chemins relatifs : **Projet > Propriétés > Général > Enregistrer les chemins : Relatif**).
-3. Comprime le dossier en `nom_prenom_projet.zip`, qui doit peser **moins de 2 Go** : au-delà, **sans compromettre la reproductibilité**, réduis l'étendue géographique des données partagées pour te concentrer sur la zone d'étude, ré-échantillonne les rasters, ou ne conserve que les couches `source_` nécessaires à rejouer la chaîne.
+3. Comprime le dossier en `nom_prenom_projet.zip`, qui doit peser **moins de 2 Go** : au-delà, **sans compromettre la reproductibilité**, réduis l'étendue géographique des données partagées pour te concentrer sur la zone d'étude ou ré-échantillonne les rasters.
 4. Copie le `.zip` sur OneDrive et place son lien de partage sur la page projet de ton site web.
 5. Dépose l'adresse de ton site web sur [Moodle]({{ MOODLE_URL }}) : **c'est le rendu final**.
 
 ## 4. Critères d'évaluation du rendu final
 - Le rendu est complet, conforme aux consignes et déposé dans les délais.
-- Le GeoPackage est complet et contient les couches préfixées `source_` / `temp_` / `input_` / `results_`.
+- Le GeoPackage est complet et contient les couches classées dans les groupes `source`,  `temp`, `input`, `results`.
 - La chaîne de pré-traitements est logique, justifiée et automatisée.
 - Le notebook maître Python est exécutable de bout en bout sur une autre machine à partir du `README` et du fichier d'environnement. Il est documenté.
 - Les modèles sont correctement ajustés, évalués et comparés ; le choix du modèle retenu est justifié et les résidus sont analysés.
